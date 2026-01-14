@@ -1,0 +1,228 @@
+{
+  "schema": "petnourish_places_v1",
+  "country": "Vietnam",
+  "cities": [
+    { "id": "HCM", "name": "Ho Chi Minh City", "center": { "lat": 10.7769, "lng": 106.7009 } },
+    { "id": "HN", "name": "Ha Noi", "center": { "lat": 21.0278, "lng": 105.8342 } },
+    { "id": "DN", "name": "Da Nang", "center": { "lat": 16.0544, "lng": 108.2022 } }
+  ],
+  "places": [
+    {
+      "id": "hcm_shop_001",
+      "type": "Shop",
+      "name": "PetNourish Mart – Quận 1",
+      "cityId": "HCM",
+      "address": "123 Nguyễn Trãi, Q1, TP.HCM",
+      "geo": { "lat": 10.7682, "lng": 106.6948 },
+      "phone": "028-7300-1001",
+      "hours": { "monSun": "08:00-22:00" },
+      "tags": ["Pet Food", "Delivery", "Best Price"],
+      "delivery": { "available": true, "radiusKm": 7, "fee": 20000 },
+      "payment": ["Cash", "Momo", "Bank Transfer"],
+      "ratingDemo": 4.7
+    },
+    {
+      "id": "hcm_shop_002",
+      "type": "Shop",
+      "name": "BrownPaw Pet Store – Bình Thạnh",
+      "cityId": "HCM",
+      "address": "45 Xô Viết Nghệ Tĩnh, Bình Thạnh, TP.HCM",
+      "geo": { "lat": 10.8039, "lng": 106.7113 },
+      "phone": "028-7300-1002",
+      "hours": { "monSun": "09:00-21:30" },
+      "tags": ["Food", "Toys", "Grooming Items"],
+      "delivery": { "available": true, "radiusKm": 6, "fee": 25000 },
+      "payment": ["Cash", "Momo"],
+      "ratingDemo": 4.5
+    },
+    {
+      "id": "hcm_shop_003",
+      "type": "Shop",
+      "name": "Meow&Woof Supply – Thủ Đức",
+      "cityId": "HCM",
+      "address": "88 Võ Văn Ngân, Thủ Đức, TP.HCM",
+      "geo": { "lat": 10.8492, "lng": 106.7556 },
+      "phone": "028-7300-1003",
+      "hours": { "monSat": "08:30-21:00", "sun": "09:00-20:00" },
+      "tags": ["Bulk", "Wholesale", "Cat Litter"],
+      "delivery": { "available": true, "radiusKm": 10, "fee": 30000 },
+      "payment": ["Cash", "Momo", "ZaloPay"],
+      "ratingDemo": 4.6
+    },
+
+    {
+      "id": "hcm_vet_001",
+      "type": "Vet",
+      "name": "CityPet Animal Clinic – Q3",
+      "cityId": "HCM",
+      "address": "210 Cách Mạng Tháng 8, Q3, TP.HCM",
+      "geo": { "lat": 10.7844, "lng": 106.6676 },
+      "phone": "028-7300-2001",
+      "hours": { "monSun": "08:00-20:00" },
+      "emergency": false,
+      "services": ["s_vet_checkup", "s_vet_vaccine_combo", "s_vet_deworm", "s_vet_microchip"],
+      "ratingDemo": 4.4
+    },
+    {
+      "id": "hcm_vet_002",
+      "type": "Vet",
+      "name": "Emergency Pet Hospital – Phú Nhuận",
+      "cityId": "HCM",
+      "address": "12 Phan Xích Long, Phú Nhuận, TP.HCM",
+      "geo": { "lat": 10.7994, "lng": 106.6808 },
+      "phone": "028-7300-2002",
+      "hours": { "monSun": "00:00-23:59" },
+      "emergency": true,
+      "services": ["s_vet_checkup", "s_vet_emergency", "s_vet_vaccine_combo", "s_vet_deworm"],
+      "ratingDemo": 4.6
+    },
+
+    {
+      "id": "hcm_hub_001",
+      "type": "PetHub",
+      "name": "PawCare Hub – Quận 7",
+      "cityId": "HCM",
+      "address": "77 Nguyễn Thị Thập, Q7, TP.HCM",
+      "geo": { "lat": 10.7357, "lng": 106.7217 },
+      "phone": "028-7300-3001",
+      "hours": { "monSun": "08:00-21:00" },
+      "services": ["s_groom_basic", "s_groom_full", "s_haircut", "s_daycare_half", "s_daycare_full", "s_boarding_night"],
+      "notes": ["Có khu chơi", "Có camera (demo)"],
+      "ratingDemo": 4.7
+    },
+    {
+      "id": "hcm_hub_002",
+      "type": "PetHub",
+      "name": "BeigeTail Grooming & Hotel – Gò Vấp",
+      "cityId": "HCM",
+      "address": "5 Quang Trung, Gò Vấp, TP.HCM",
+      "geo": { "lat": 10.8381, "lng": 106.6696 },
+      "phone": "028-7300-3002",
+      "hours": { "monSun": "09:00-20:30" },
+      "services": ["s_groom_full", "s_haircut", "s_boarding_day", "s_boarding_night"],
+      "ratingDemo": 4.5
+    },
+
+    {
+      "id": "hn_shop_001",
+      "type": "Shop",
+      "name": "PetNourish Mart – Cầu Giấy",
+      "cityId": "HN",
+      "address": "20 Trần Thái Tông, Cầu Giấy, Hà Nội",
+      "geo": { "lat": 21.0331, "lng": 105.7898 },
+      "phone": "024-7300-1001",
+      "hours": { "monSun": "08:00-22:00" },
+      "tags": ["Pet Food", "Fast Delivery"],
+      "delivery": { "available": true, "radiusKm": 7, "fee": 20000 },
+      "payment": ["Cash", "Momo", "Bank Transfer"],
+      "ratingDemo": 4.6
+    },
+    {
+      "id": "hn_shop_002",
+      "type": "Shop",
+      "name": "OldQuarter Pet Supplies – Hoàn Kiếm",
+      "cityId": "HN",
+      "address": "9 Hàng Bông, Hoàn Kiếm, Hà Nội",
+      "geo": { "lat": 21.0282, "lng": 105.8482 },
+      "phone": "024-7300-1002",
+      "hours": { "monSun": "09:00-21:00" },
+      "tags": ["Food", "Litter", "Accessories"],
+      "delivery": { "available": true, "radiusKm": 5, "fee": 25000 },
+      "payment": ["Cash", "Momo"],
+      "ratingDemo": 4.4
+    },
+
+    {
+      "id": "hn_vet_001",
+      "type": "Vet",
+      "name": "Hanoi Pet Clinic – Đống Đa",
+      "cityId": "HN",
+      "address": "160 Xã Đàn, Đống Đa, Hà Nội",
+      "geo": { "lat": 21.0147, "lng": 105.8358 },
+      "phone": "024-7300-2001",
+      "hours": { "monSun": "08:00-20:30" },
+      "emergency": false,
+      "services": ["s_vet_checkup", "s_vet_vaccine_combo", "s_vet_deworm", "s_vet_microchip"],
+      "ratingDemo": 4.5
+    },
+    {
+      "id": "hn_vet_002",
+      "type": "Vet",
+      "name": "24/7 Animal Hospital – Tây Hồ",
+      "cityId": "HN",
+      "address": "50 Lạc Long Quân, Tây Hồ, Hà Nội",
+      "geo": { "lat": 21.0647, "lng": 105.8161 },
+      "phone": "024-7300-2002",
+      "hours": { "monSun": "00:00-23:59" },
+      "emergency": true,
+      "services": ["s_vet_emergency", "s_vet_checkup", "s_vet_vaccine_combo"],
+      "ratingDemo": 4.6
+    },
+
+    {
+      "id": "hn_hub_001",
+      "type": "PetHub",
+      "name": "TranquilPaw Pet Hotel – Nam Từ Liêm",
+      "cityId": "HN",
+      "address": "12 Mễ Trì, Nam Từ Liêm, Hà Nội",
+      "geo": { "lat": 21.0136, "lng": 105.7814 },
+      "phone": "024-7300-3001",
+      "hours": { "monSun": "08:00-21:00" },
+      "services": ["s_groom_full", "s_haircut", "s_daycare_full", "s_boarding_night", "s_walk_30"],
+      "ratingDemo": 4.7
+    },
+
+    {
+      "id": "dn_shop_001",
+      "type": "Shop",
+      "name": "PetNourish Mart – Hải Châu",
+      "cityId": "DN",
+      "address": "90 Hùng Vương, Hải Châu, Đà Nẵng",
+      "geo": { "lat": 16.0676, "lng": 108.2223 },
+      "phone": "0236-7300-1001",
+      "hours": { "monSun": "08:00-21:30" },
+      "tags": ["Pet Food", "Litter", "Same-day delivery"],
+      "delivery": { "available": true, "radiusKm": 6, "fee": 20000 },
+      "payment": ["Cash", "Momo"],
+      "ratingDemo": 4.5
+    },
+    {
+      "id": "dn_vet_001",
+      "type": "Vet",
+      "name": "Da Nang Pet Clinic – Sơn Trà",
+      "cityId": "DN",
+      "address": "25 Ngô Quyền, Sơn Trà, Đà Nẵng",
+      "geo": { "lat": 16.0719, "lng": 108.2347 },
+      "phone": "0236-7300-2001",
+      "hours": { "monSun": "08:00-20:00" },
+      "emergency": false,
+      "services": ["s_vet_checkup", "s_vet_vaccine_combo", "s_vet_deworm"],
+      "ratingDemo": 4.4
+    },
+    {
+      "id": "dn_vet_002",
+      "type": "Vet",
+      "name": "24/7 Emergency Animal Hospital – Ngũ Hành Sơn",
+      "cityId": "DN",
+      "address": "11 Nguyễn Văn Thoại, Ngũ Hành Sơn, Đà Nẵng",
+      "geo": { "lat": 16.0514, "lng": 108.2462 },
+      "phone": "0236-7300-2002",
+      "hours": { "monSun": "00:00-23:59" },
+      "emergency": true,
+      "services": ["s_vet_emergency", "s_vet_checkup", "s_vet_vaccine_combo"],
+      "ratingDemo": 4.6
+    },
+    {
+      "id": "dn_hub_001",
+      "type": "PetHub",
+      "name": "SeaBreeze Pet Hub – Thanh Khê",
+      "cityId": "DN",
+      "address": "40 Điện Biên Phủ, Thanh Khê, Đà Nẵng",
+      "geo": { "lat": 16.0732, "lng": 108.1898 },
+      "phone": "0236-7300-3001",
+      "hours": { "monSun": "08:00-21:00" },
+      "services": ["s_groom_basic", "s_groom_full", "s_daycare_half", "s_boarding_day", "s_walk_30"],
+      "ratingDemo": 4.5
+    }
+  ]
+}

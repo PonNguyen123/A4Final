@@ -1,0 +1,160 @@
+{
+  "currency": "VND",
+  "lastUpdated": "2026-01-14",
+  "categories": [
+    "Dry Food",
+    "Wet Food",
+    "Treats",
+    "Milk & Supplements",
+    "Litter & Hygiene",
+    "Shampoo & Grooming",
+    "Toys",
+    "Carriers & Accessories"
+  ],
+  "products": [
+    {
+      "id": "p_cat_dry_royal_kitten_2kg",
+      "name": "Royal Canin Kitten",
+      "brand": "Royal Canin",
+      "pet": "Cat",
+      "category": "Dry Food",
+      "size": "2kg",
+      "lifeStage": "Kitten",
+      "description": "Hỗ trợ tiêu hoá, tăng miễn dịch cho mèo con.",
+      "ingredientsNote": "Gà, gạo, chất xơ, vitamin & khoáng.",
+      "barcode": "DEMO-8930001"
+    },
+    {
+      "id": "p_cat_dry_whiskas_adult_1_2kg",
+      "name": "Whiskas Adult",
+      "brand": "Whiskas",
+      "pet": "Cat",
+      "category": "Dry Food",
+      "size": "1.2kg",
+      "lifeStage": "Adult",
+      "description": "Hạt khô cho mèo trưởng thành, mùi vị dễ ăn.",
+      "barcode": "DEMO-8930002"
+    },
+    {
+      "id": "p_cat_wet_whiskas_pouch_85g_tuna",
+      "name": "Whiskas Pouch Tuna",
+      "brand": "Whiskas",
+      "pet": "Cat",
+      "category": "Wet Food",
+      "size": "85g",
+      "lifeStage": "All",
+      "description": "Pate gói vị cá ngừ.",
+      "barcode": "DEMO-8930003"
+    },
+    {
+      "id": "p_cat_wet_sheba_85g",
+      "name": "Sheba Pouch",
+      "brand": "Sheba",
+      "pet": "Cat",
+      "category": "Wet Food",
+      "size": "85g",
+      "lifeStage": "Adult",
+      "description": "Pate Sheba thơm, mềm, dễ ăn.",
+      "barcode": "DEMO-8930004"
+    },
+    {
+      "id": "p_cat_litter_bentonite_10l",
+      "name": "Cát vệ sinh Bentonite",
+      "brand": "Generic VN",
+      "pet": "Cat",
+      "category": "Litter & Hygiene",
+      "size": "10L",
+      "lifeStage": "All",
+      "description": "Vón cục nhanh, khử mùi cơ bản.",
+      "barcode": "DEMO-8930005"
+    },
+    {
+      "id": "p_cat_litter_tofu_6l",
+      "name": "Cát Tofu",
+      "brand": "Generic VN",
+      "pet": "Cat",
+      "category": "Litter & Hygiene",
+      "size": "6L",
+      "lifeStage": "All",
+      "description": "Thân thiện môi trường, ít bụi, có thể xả (tuỳ loại).",
+      "barcode": "DEMO-8930006"
+    },
+    {
+      "id": "p_dog_dry_pedigree_adult_3kg",
+      "name": "Pedigree Adult",
+      "brand": "Pedigree",
+      "pet": "Dog",
+      "category": "Dry Food",
+      "size": "3kg",
+      "lifeStage": "Adult",
+      "description": "Hạt khô cho chó trưởng thành.",
+      "barcode": "DEMO-8930007"
+    },
+    {
+      "id": "p_dog_dry_smartheart_puppy_3kg",
+      "name": "SmartHeart Puppy",
+      "brand": "SmartHeart",
+      "pet": "Dog",
+      "category": "Dry Food",
+      "size": "3kg",
+      "lifeStage": "Puppy",
+      "description": "Hỗ trợ phát triển xương và hệ miễn dịch cho chó con.",
+      "barcode": "DEMO-8930008"
+    },
+    {
+      "id": "p_dog_treat_jerky_100g",
+      "name": "Jerky Treat",
+      "brand": "Generic",
+      "pet": "Dog",
+      "category": "Treats",
+      "size": "100g",
+      "lifeStage": "All",
+      "description": "Snack thưởng dạng jerky.",
+      "barcode": "DEMO-8930009"
+    },
+    {
+      "id": "p_pet_shampoo_oatmeal_500ml",
+      "name": "Shampoo Oatmeal",
+      "brand": "TropiClean (Demo)",
+      "pet": "Both",
+      "category": "Shampoo & Grooming",
+      "size": "500ml",
+      "lifeStage": "All",
+      "description": "Sữa tắm yến mạch, dịu da (demo).",
+      "barcode": "DEMO-8930010"
+    },
+    {
+      "id": "p_supplement_vitamins_60tabs",
+      "name": "Multivitamin",
+      "brand": "VetriScience (Demo)",
+      "pet": "Both",
+      "category": "Milk & Supplements",
+      "size": "60 tabs",
+      "lifeStage": "All",
+      "description": "Vitamin tổng hợp hỗ trợ lông da & miễn dịch (demo).",
+      "barcode": "DEMO-8930011"
+    },
+    {
+      "id": "p_toy_ball_rubber",
+      "name": "Rubber Ball Toy",
+      "brand": "Generic",
+      "pet": "Dog",
+      "category": "Toys",
+      "size": "1 pc",
+      "lifeStage": "All",
+      "description": "Bóng cao su đồ chơi cho chó.",
+      "barcode": "DEMO-8930012"
+    },
+    {
+      "id": "p_carrier_cat_m",
+      "name": "Cat Carrier Size M",
+      "brand": "Generic",
+      "pet": "Cat",
+      "category": "Carriers & Accessories",
+      "size": "M",
+      "lifeStage": "All",
+      "description": "Lồng vận chuyển mèo size M.",
+      "barcode": "DEMO-8930013"
+    }
+  ]
+}

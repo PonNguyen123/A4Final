@@ -1,0 +1,20 @@
+{
+  "currency": "VND",
+  "services": [
+    { "id": "s_groom_basic", "name": "Tắm cơ bản", "type": "Grooming", "pet": "Both", "minPrice": 120000, "maxPrice": 300000 },
+    { "id": "s_groom_full", "name": "Tắm + sấy + vệ sinh tai/móng", "type": "Grooming", "pet": "Both", "minPrice": 180000, "maxPrice": 450000 },
+    { "id": "s_haircut", "name": "Cắt tỉa lông", "type": "Grooming", "pet": "Both", "minPrice": 200000, "maxPrice": 700000 },
+    { "id": "s_boarding_day", "name": "Giữ thú theo ngày", "type": "Boarding", "pet": "Both", "minPrice": 150000, "maxPrice": 450000 },
+    { "id": "s_boarding_night", "name": "Khách sạn thú cưng (qua đêm)", "type": "Boarding", "pet": "Both", "minPrice": 200000, "maxPrice": 650000 },
+    { "id": "s_daycare_half", "name": "Daycare nửa ngày", "type": "Daycare", "pet": "Both", "minPrice": 120000, "maxPrice": 300000 },
+    { "id": "s_daycare_full", "name": "Daycare cả ngày", "type": "Daycare", "pet": "Both", "minPrice": 180000, "maxPrice": 400000 },
+    { "id": "s_walk_30", "name": "Dắt chó 30 phút", "type": "Walking", "pet": "Dog", "minPrice": 60000, "maxPrice": 120000 },
+    { "id": "s_walk_60", "name": "Dắt chó 60 phút", "type": "Walking", "pet": "Dog", "minPrice": 90000, "maxPrice": 180000 },
+    { "id": "s_training_basic", "name": "Huấn luyện cơ bản (gói)", "type": "Training", "pet": "Dog", "minPrice": 1500000, "maxPrice": 5000000 },
+    { "id": "s_vet_checkup", "name": "Khám tổng quát", "type": "Vet", "pet": "Both", "minPrice": 80000, "maxPrice": 250000 },
+    { "id": "s_vet_vaccine_combo", "name": "Tiêm vaccine combo", "type": "Vet", "pet": "Both", "minPrice": 200000, "maxPrice": 700000 },
+    { "id": "s_vet_deworm", "name": "Tẩy giun", "type": "Vet", "pet": "Both", "minPrice": 70000, "maxPrice": 250000 },
+    { "id": "s_vet_microchip", "name": "Gắn microchip", "type": "Vet", "pet": "Both", "minPrice": 250000, "maxPrice": 650000 },
+    { "id": "s_vet_emergency", "name": "Cấp cứu", "type": "Vet", "pet": "Both", "minPrice": 300000, "maxPrice": 2000000 }
+  ]
+}

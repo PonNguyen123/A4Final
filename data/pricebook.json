@@ -1,0 +1,52 @@
+{
+  "currency": "VND",
+  "priceBook": [
+    {
+      "shopId": "hcm_shop_001",
+      "items": [
+        { "productId": "p_cat_dry_royal_kitten_2kg", "price": 520000, "stock": 24, "promo": { "type": "percent", "value": 5, "endDate": "2026-02-01" } },
+        { "productId": "p_cat_dry_whiskas_adult_1_2kg", "price": 175000, "stock": 40, "promo": null },
+        { "productId": "p_cat_wet_whiskas_pouch_85g_tuna", "price": 19000, "stock": 200, "promo": { "type": "bundle", "value": "Mua 10 tặng 1" } },
+        { "productId": "p_cat_wet_sheba_85g", "price": 28000, "stock": 140, "promo": null },
+        { "productId": "p_cat_litter_bentonite_10l", "price": 135000, "stock": 60, "promo": null },
+        { "productId": "p_cat_litter_tofu_6l", "price": 155000, "stock": 55, "promo": { "type": "percent", "value": 7, "endDate": "2026-01-30" } },
+        { "productId": "p_dog_dry_pedigree_adult_3kg", "price": 215000, "stock": 30, "promo": null },
+        { "productId": "p_dog_dry_smartheart_puppy_3kg", "price": 245000, "stock": 28, "promo": null },
+        { "productId": "p_dog_treat_jerky_100g", "price": 59000, "stock": 90, "promo": null },
+        { "productId": "p_pet_shampoo_oatmeal_500ml", "price": 175000, "stock": 25, "promo": null },
+        { "productId": "p_supplement_vitamins_60tabs", "price": 295000, "stock": 18, "promo": null },
+        { "productId": "p_toy_ball_rubber", "price": 35000, "stock": 120, "promo": null },
+        { "productId": "p_carrier_cat_m", "price": 220000, "stock": 15, "promo": null }
+      ]
+    },
+    {
+      "shopId": "hcm_shop_002",
+      "items": [
+        { "productId": "p_cat_dry_royal_kitten_2kg", "price": 545000, "stock": 12, "promo": null },
+        { "productId": "p_cat_litter_tofu_6l", "price": 148000, "stock": 42, "promo": { "type": "percent", "value": 4, "endDate": "2026-01-25" } },
+        { "productId": "p_dog_dry_pedigree_adult_3kg", "price": 225000, "stock": 22, "promo": null },
+        { "productId": "p_pet_shampoo_oatmeal_500ml", "price": 165000, "stock": 18, "promo": null },
+        { "productId": "p_toy_ball_rubber", "price": 32000, "stock": 80, "promo": null }
+      ]
+    },
+    {
+      "shopId": "hn_shop_001",
+      "items": [
+        { "productId": "p_cat_dry_royal_kitten_2kg", "price": 535000, "stock": 16, "promo": null },
+        { "productId": "p_cat_wet_whiskas_pouch_85g_tuna", "price": 20000, "stock": 160, "promo": { "type": "bundle", "value": "Mua 12 tặng 1" } },
+        { "productId": "p_cat_litter_bentonite_10l", "price": 129000, "stock": 50, "promo": null },
+        { "productId": "p_dog_dry_smartheart_puppy_3kg", "price": 239000, "stock": 20, "promo": null },
+        { "productId": "p_supplement_vitamins_60tabs", "price": 305000, "stock": 10, "promo": null }
+      ]
+    },
+    {
+      "shopId": "dn_shop_001",
+      "items": [
+        { "productId": "p_cat_litter_tofu_6l", "price": 152000, "stock": 35, "promo": null },
+        { "productId": "p_dog_dry_pedigree_adult_3kg", "price": 218000, "stock": 18, "promo": null },
+        { "productId": "p_dog_treat_jerky_100g", "price": 57000, "stock": 50, "promo": null },
+        { "productId": "p_toy_ball_rubber", "price": 34000, "stock": 70, "promo": null }
+      ]
+    }
+  ]
+}

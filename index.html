@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>PetNourish – Vietnam Pet Owner App</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Falling background -->
+  <div id="fallLayer" aria-hidden="true"></div>
+
+  <!-- Top App Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🐾</div>
+      <div>
+        <div class="brandName">PetNourish</div>
+        <div class="brandSub">Vietnam Pet Owners • HCM • Hà Nội • Đà Nẵng</div>
+      </div>
+    </div>
+    <button id="btnIntro" class="chip">Hướng dẫn</button>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="tabs">
+    <button class="tab active" data-tab="mapTab">Bản đồ</button>
+    <button class="tab" data-tab="shopTab">Mua sắm</button>
+    <button class="tab" data-tab="cartTab">Giỏ hàng</button>
+    <button class="tab" data-tab="accountTab">Tài khoản</button>
+  </nav>
+
+  <!-- Content -->
+  <main class="main">
+    <!-- MAP TAB -->
+    <section id="mapTab" class="tabPane active">
+      <div class="panel searchPanel" id="mapSearchPanel">
+        <div class="row">
+          <div class="seg" id="segPet">
+            <button class="segBtn active" data-pet="cat">🐱 Mèo</button>
+            <button class="segBtn" data-pet="dog">🐶 Chó</button>
+            <button class="segBtn" data-pet="others">✨ Khác</button>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="seg" id="segNeed">
+            <button class="segBtn active" data-need="Shop">🛍️ Food Stores</button>
+            <button class="segBtn" data-need="Vet">🏥 Veterinary</button>
+            <button class="segBtn" data-need="PetHub">🏨 Hub</button>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="searchWrap" id="mapSearchWrap">
+            <input id="whereInput" class="input" placeholder="Bạn muốn đi đâu? (VN suggestions)" autocomplete="off" />
+            <button id="btnSavePlace" class="btnSmall">Lưu</button>
+          </div>
+        </div>
+
+        <div id="suggestList" class="suggest"></div>
+
+        <div class="row metaRow">
+          <div class="metaPill" id="gpsStatus">GPS: chưa bật</div>
+          <div class="metaPill" id="cityHint">Gợi ý: HCM / HN / DN</div>
+        </div>
+
+        <div class="row savedRow">
+          <div class="savedTitle">Địa điểm đã lưu</div>
+          <div id="savedPlaces" class="savedChips"></div>
+        </div>
+      </div>
+
+      <div id="mapWrap" class="mapWrap">
+        <div id="map" class="map"></div>
+
+        <!-- Map Buttons -->
+        <div class="mapBtns">
+          <button id="zoomIn" class="mapBtn">＋</button>
+          <button id="zoomOut" class="mapBtn">－</button>
+          <button id="targetGps" class="mapBtn">🎯</button>
+          <button id="toFull" class="mapBtn">⛶</button>
+          <button id="fromFull" class="mapBtn hidden">↙</button>
+          <button id="emergency" class="mapBtn danger">🚨</button>
+        </div>
+
+        <!-- Map mini info -->
+        <div class="mapInfo" id="mapInfo"></div>
+      </div>
+    </section>
+
+    <!-- SHOP TAB -->
+    <section id="shopTab" class="tabPane">
+      <div class="panel">
+        <div class="shopTop">
+          <input id="shopSearch" class="input" placeholder="Tìm sản phẩm (gợi ý theo dữ liệu app)" autocomplete="off"/>
+          <button id="btnPetProfile" class="btnSmall">Hồ sơ thú</button>
+        </div>
+        <div id="shopSuggest" class="suggest"></div>
+
+        <div class="filters">
+          <select id="filterSort" class="select">
+            <option value="wallet">Best for wallet</option>
+            <option value="rating">Star rate cao</option>
+            <option value="sold">Bán chạy</option>
+            <option value="protein">Protein cao</option>
+            <option value="nearest">Gần nhất (theo GPS)</option>
+          </select>
+
+          <select id="filterPet" class="select">
+            <option value="All">Tất cả</option>
+            <option value="Cat">Mèo</option>
+            <option value="Dog">Chó</option>
+            <option value="Both">Cả hai</option>
+          </select>
+
+          <button id="btnCompareOpen" class="chip">So sánh (2–3)</button>
+        </div>
+
+        <div id="productGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <!-- CART TAB -->
+    <section id="cartTab" class="tabPane">
+      <div class="panel">
+        <div class="cartHeader">
+          <div class="cartTitle">Giỏ hàng</div>
+          <div id="cartTotal" class="cartTotal">0đ</div>
+        </div>
+
+        <div id="cartList" class="cartList"></div>
+
+        <div class="shipGo">
+          <button id="btnGo" class="btnPrimary">GO (đến cửa hàng gần nhất)</button>
+          <button id="btnShip" class="btnSecondary">SHIP (đặt shipper)</button>
+        </div>
+
+        <div id="paymentBox" class="payment hidden">
+          <div class="payTitle">Thanh toán (Demo)</div>
+          <div class="payRow">
+            <label class="payLabel">Địa chỉ nhận</label>
+            <input id="shipAddress" class="input" placeholder="VD: 12 Nguyễn Huệ, Q1, TP.HCM" />
+          </div>
+          <div class="payRow">
+            <label class="payLabel">Ghi chú</label>
+            <input id="shipNote" class="input" placeholder="Gọi trước / gửi giờ..." />
+          </div>
+          <button id="btnBookShipper" class="btnPrimary">Book Shipper (Demo)</button>
+          <div id="shipResult" class="shipResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCOUNT TAB -->
+    <section id="accountTab" class="tabPane">
+      <div class="panel">
+        <div class="accTitle">Tài khoản & Gói nâng cấp</div>
+        <div id="tierNow" class="metaPill">Gói hiện tại: FREE</div>
+
+        <div class="tiers">
+          <div class="tierCard">
+            <div class="tierName">FREE / STANDARD</div>
+            <div class="tierPrice">0đ</div>
+            <ul class="tierList">
+              <li>Map + GPS</li>
+              <li>Gợi ý cửa hàng / thú y / hub</li>
+              <li>Shopping cơ bản + giỏ hàng</li>
+            </ul>
+            <button class="btnSecondary tierBtn" data-tier="FREE">Chọn FREE</button>
+          </div>
+
+          <div class="tierCard">
+            <div class="tierName">STANDARD / LOVER</div>
+            <div class="tierPrice">19.999đ</div>
+            <ul class="tierList">
+              <li>Compare 3 sản phẩm</li>
+              <li>Yêu thích không giới hạn</li>
+              <li>Ưu tiên “Best for wallet”</li>
+            </ul>
+            <button class="btnPrimary tierBtn" data-tier="LOVER">Nâng cấp LOVER</button>
+          </div>
+
+          <div class="tierCard">
+            <div class="tierName">LOVER / PREMIUM</div>
+            <div class="tierPrice">49.999đ</div>
+            <ul class="tierList">
+              <li>Ưu tiên tuyến đường (demo)</li>
+              <li>Gợi ý thông minh theo hồ sơ thú</li>
+              <li>Ưu đãi phí ship (demo)</li>
+            </ul>
+            <button class="btnPrimary tierBtn" data-tier="PREMIUM">Nâng cấp PREMIUM</button>
+          </div>
+        </div>
+
+        <div class="note">
+          * Tất cả thanh toán là demo để bạn trình bày MVP. Bạn có thể thay bằng cổng thanh toán thật sau.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- INTRO OVERLAY -->
+  <div id="introOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="overlayCard">
+      <div class="overlayTitle">Chào mừng bạn đến PetNourish</div>
+      <div id="introText" class="overlayText"></div>
+
+      <!-- Glowing yellow square guide -->
+      <div class="guideWrap">
+        <svg id="guideSvg" class="guideSvg" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <rect id="guideRect" x="10" y="10" width="80" height="80" rx="10" ry="10"></rect>
+        </svg>
+      </div>
+
+      <div class="overlayBtns">
+        <button id="introBack" class="btnSecondary">Quay lại</button>
+        <button id="introNext" class="btnPrimary">Tiếp</button>
+        <button id="introDone" class="btnPrimary hidden">Bắt đầu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare modal -->
+  <div id="compareModal" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="overlayCard wide">
+      <div class="overlayTitle">So sánh sản phẩm (2–3)</div>
+      <div id="compareGrid" class="compareGrid"></div>
+      <div class="overlayBtns">
+        <button id="compareClose" class="btnSecondary">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pet profile modal -->
+  <div id="petModal" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="overlayCard">
+      <div class="overlayTitle">Hồ sơ thú cưng</div>
+
+      <div class="formRow">
+        <label class="payLabel">Tên thú</label>
+        <input id="petName" class="input" placeholder="Milo / Luna..." />
+      </div>
+
+      <div class="formRow">
+        <label class="payLabel">Loài</label>
+        <select id="petType" class="select">
+          <option value="Cat">Mèo</option>
+          <option value="Dog">Chó</option>
+          <option value="Others">Khác</option>
+        </select>
+      </div>
+
+      <div class="formRow">
+        <label class="payLabel">Tuổi (năm)</label>
+        <input id="petAge" class="input" type="number" min="0" step="1" placeholder="1" />
+      </div>
+
+      <div class="formRow">
+        <label class="payLabel">Cân nặng (kg)</label>
+        <input id="petWeight" class="input" type="number" min="0" step="0.1" placeholder="3.5" />
+      </div>
+
+      <div class="formRow">
+        <label class="payLabel">Ghi chú</label>
+        <input id="petNote" class="input" placeholder="Dị ứng / thích vị cá..." />
+      </div>
+
+      <div class="overlayBtns">
+        <button id="petClose" class="btnSecondary">Đóng</button>
+        <button id="petSave" class="btnPrimary">Lưu hồ sơ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script src="js/data-loader.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

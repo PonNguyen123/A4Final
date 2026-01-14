@@ -1,0 +1,20 @@
+{
+  "schema": "vn_suggestions_v1",
+  "items": [
+    { "id": "vn_hcm_ben_thanh", "name": "Chợ Bến Thành", "cityId": "HCM", "lat": 10.7726, "lng": 106.6980, "tags": ["landmark"] },
+    { "id": "vn_hcm_nguyen_hue", "name": "Phố đi bộ Nguyễn Huệ", "cityId": "HCM", "lat": 10.7743, "lng": 106.7032, "tags": ["street"] },
+    { "id": "vn_hcm_suon_tien", "name": "KDL Suối Tiên", "cityId": "HCM", "lat": 10.8699, "lng": 106.8036, "tags": ["park"] },
+    { "id": "vn_hcm_dam_sen", "name": "Công viên Đầm Sen", "cityId": "HCM", "lat": 10.7629, "lng": 106.6346, "tags": ["park"] },
+    { "id": "vn_hcm_dhqt", "name": "Đại học Quốc Tế (ĐHQG)", "cityId": "HCM", "lat": 10.8804, "lng": 106.8028, "tags": ["school"] },
+
+    { "id": "vn_hn_ho_guom", "name": "Hồ Hoàn Kiếm", "cityId": "HN", "lat": 21.0286, "lng": 105.8522, "tags": ["landmark"] },
+    { "id": "vn_hn_lang_bac", "name": "Lăng Bác", "cityId": "HN", "lat": 21.0368, "lng": 105.8342, "tags": ["landmark"] },
+    { "id": "vn_hn_my_dinh", "name": "Sân vận động Mỹ Đình", "cityId": "HN", "lat": 21.0206, "lng": 105.7650, "tags": ["stadium"] },
+    { "id": "vn_hn_van_mieu", "name": "Văn Miếu - Quốc Tử Giám", "cityId": "HN", "lat": 21.0280, "lng": 105.8350, "tags": ["landmark"] },
+
+    { "id": "vn_dn_cau_rong", "name": "Cầu Rồng", "cityId": "DN", "lat": 16.0605, "lng": 108.2270, "tags": ["landmark"] },
+    { "id": "vn_dn_my_khe", "name": "Biển Mỹ Khê", "cityId": "DN", "lat": 16.0599, "lng": 108.2440, "tags": ["beach"] },
+    { "id": "vn_dn_ba_na", "name": "Bà Nà Hills", "cityId": "DN", "lat": 15.9952, "lng": 107.9976, "tags": ["tourism"] },
+    { "id": "vn_dn_san_bay", "name": "Sân bay Đà Nẵng", "cityId": "DN", "lat": 16.0439, "lng": 108.1994, "tags": ["airport"] }
+  ]
+}
